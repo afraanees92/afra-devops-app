@@ -1,0 +1,24 @@
+{
+  "name": "afra-devops-app",
+  "version": "1.0.0",
+  "description": "Modern DevOps CI/CD Pipeline App using Docker and GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"No tests configured yet\""
+  },
+  "keywords": [
+    "devops",
+    "docker",
+    "github-actions",
+    "ci-cd",
+    "nodejs"
+  ],
+  "author": "Afra",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
